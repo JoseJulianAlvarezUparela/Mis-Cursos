@@ -1,0 +1,113 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>21. Parametros REST &amp; Operador Spread</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 21</p>
+              <h2>Parametros REST &amp; Operador Spread</h2>
+              <p>Parametros REST &amp; Operador Spread</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Operador rest para parametros</li>\n<li>Operador spread para copiar/expandir</li>\n<li>Uso en arrays y objetos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>function sumar(a, b, ...c) {
+    let resultado = a + b;
+
+    c.forEach(function(n) {
+        resultado += n;
+    })
+    return resultado;
+}
+
+console.log(sumar(1, 2));
+console.log(sumar(1, 2, 3));    
+console.log(sumar(1, 2, 3, 4));
+console.log(sumar(1, 2, 3, 4, 5));
+console.log(sumar(1, 2, 3, 4, 5, 6,));
+console.log(sumar(1, 2, 3, 4, 5, 6, 7));
+console.log(&quot;---------------&quot;);
+
+
+
+const arr1 = [1, 2, 3, 4, 5];
+const arr2 = [6, 7, 8, 9, 10];
+
+console.log(arr1, arr2);
+
+const arr3 = [...arr1, ...arr2]
+console.log(arr3);
+
+
+
+
+
+
+
+
+
+
+
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo principal</strong><p>Resumen del flujo del codigo y sus pasos esenciales.</p></div>\n<div><strong>Detalle clave</strong><p>Enfasis en la parte mas importante del tema.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Operador rest para parametros</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

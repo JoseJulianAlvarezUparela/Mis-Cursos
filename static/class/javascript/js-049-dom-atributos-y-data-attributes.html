@@ -1,0 +1,102 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>49. DOM Atributos y Data-Attributes</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 49</p>
+              <h2>DOM Atributos y Data-Attributes</h2>
+              <p>DOM Atributos y Data-Attributes</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Seleccion de elementos</li>\n<li>Manipulacion del DOM</li>\n<li>Eventos y atributos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>console.log(document.documentElement.lang);
+console.log(document.documentElement.getAttribute(&quot;lang&quot;));
+
+console.log(document.querySelector(&quot;.link-dom&quot;).href)
+console.log(document.querySelector(&quot;.link-dom&quot;).getAttribute(&quot;href&quot;))
+
+document.documentElement.lang = &quot;en&quot;;
+console.log(document.documentElement.lang);
+console.log(document.documentElement.getAttribute(&quot;lang&quot;, &quot;es-MX&quot;));
+
+
+const $linkDOM = document.querySelector(&quot;.link-dom&quot;);
+
+$linkDOM.setAttribute(&quot;target&quot;, &quot;_blank&quot;);
+$linkDOM.setAttribute(&quot;href&quot;, &quot;https://youtube.com&quot;);
+console.log($linkDOM.hasAttribute(&quot;rel&quot;))
+$linkDOM.removeAttribute(&quot;rel&quot;);
+
+console.log($linkDOM.getAttribute(&quot;data-description&quot;))
+console.log($linkDOM.dataset)
+console.log($linkDOM.dataset.description)
+
+$linkDOM.setAttribute(&quot;data-description&quot;, &quot;Modelo de Objeto del Documento&quot;);
+
+console.log($linkDOM.dataset.description)
+
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Seleccion</strong><p>Se obtiene un nodo con querySelector o getElementById antes de modificarlo.</p></div>\n<div><strong>Manipulacion</strong><p>Se ajustan clases, atributos o contenido para reflejar cambios en la vista.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Seleccion de elementos</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

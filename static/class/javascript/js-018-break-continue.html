@@ -1,0 +1,102 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>18. Break &amp; continue</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 18</p>
+              <h2>Break &amp; continue</h2>
+              <p>Break &amp; continue</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Concepto principal del tema</li>\n<li>Uso basico en JavaScript</li>\n<li>Ejemplos practicos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>// Ejemplo de uso de switch case
+const opcion = 2;
+
+switch (opcion) {
+    case 1:
+        console.log(&quot;Seleccionaste la opciÃ³n 1&quot;);
+        break;
+    case 2:
+        console.log(&quot;Seleccionaste la opciÃ³n 2&quot;);
+        break;
+    case 3:
+        console.log(&quot;Seleccionaste la opciÃ³n 3&quot;);
+        break;
+    default:
+        console.log(&quot;OpciÃ³n no vÃ¡lida&quot;);
+        break;
+}
+
+
+let numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+for (let i = 0; i &lt; numeros.length; i++) {
+    if (numeros[i] === 5) {
+        break; // Sale del ciclo cuando el nÃºmero es 5
+    }
+    console.log(numeros[i]);
+}</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Iteracion</strong><p>Se repite un bloque con una condicion o rango definido.</p></div>\n<div><strong>Control</strong><p>break y continue permiten cortar o saltar iteraciones.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Concepto principal del tema</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

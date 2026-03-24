@@ -1,0 +1,118 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>59. DOM Eventos con parametros y remover eventos</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 59</p>
+              <h2>DOM Eventos con parametros y remover eventos</h2>
+              <p>DOM Eventos con parametros y remover eventos</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Seleccion de elementos</li>\n<li>Manipulacion del DOM</li>\n<li>Eventos y atributos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>function holaMundo(){
+    console.log(&quot;Hola Mundo&quot;)
+    console.log(Event)
+}
+
+
+function saludar(nombre = &quot;No tienes nombre&quot;){
+    alert(`Hola ${nombre}`)
+}
+
+const $eventoSemantico = document.getElementById(&quot;Evento-Semantico&quot;),
+    $eventoMultiple = document.getElementById(&quot;Evento-Multiple&quot;),
+    $RemoverEvento = document.getElementById(&quot;Evento-Remover&quot;)
+
+$eventoSemantico.onclick = holaMundo
+$eventoSemantico.onclick = function(e) {
+    alert(&quot;Hola, soy un manejador de eventos semantico&quot;)
+    console.log(e)
+    console.log(Event)
+}
+
+$eventoMultiple.addEventListener(&quot;click&quot;, holaMundo)
+$eventoMultiple.addEventListener(&quot;click&quot;, (e) =&gt; {
+    alert(&quot;Manejador de eventos multiples&quot;)
+    console.log(e)
+    console.log(e.type)
+    console.log(e.target)
+});
+
+$eventoMultiple.addEventListener(&quot;click&quot;, () =&gt; {
+    saludar()
+    saludar(&quot;Lucia&quot;)
+})
+
+const removerDobleClick = (e) =&gt; {
+    alert(`Removiendo  el evento de tipo ${e.type}`)
+    console.log(e)
+    $RemoverEvento.removeEventListener(&quot;dblclick&quot;, removerDobleClick);
+    $RemoverEvento.disabled = true;
+}
+
+$RemoverEvento.addEventListener(&quot;dblclick&quot;, removerDobleClick)
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Seleccion</strong><p>Se obtiene un nodo con querySelector o getElementById antes de modificarlo.</p></div>\n<div><strong>Manipulacion</strong><p>Se ajustan clases, atributos o contenido para reflejar cambios en la vista.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Seleccion de elementos</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,124 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1.3. Manipulación de cadenas de caracteres</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">Python Programming · Clase 1.3</p>
+              <h2>Manipulación de cadenas de caracteres</h2>
+              <p>Manipulación de cadenas de caracteres</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/python-programming.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Manipulacion de cadenas</li>\n<li>Formato con f-strings</li>\n<li>Concatenacion</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>Mensaje = &quot;Hola&quot;
+Mensaje += &quot; &quot;
+Mensaje += &quot;Jose&quot;
+
+print(Mensaje)
+
+# ***********
+
+print(&quot;*******************&quot;)
+
+Mensaje = &quot;Hola&quot;
+Espacio = &quot; &quot;
+Nombre = &quot;Jose&quot;
+
+print(Mensaje + Espacio + Nombre)
+
+Num_Uno = 2
+Num_Dos = 4
+Resultado = Num_Uno + Num_Dos
+
+
+
+print(Num_Dos + Num_Uno)
+Resultado = str(Resultado)
+print(&quot;El resultado es: &quot; + Resultado)
+
+
+print(&quot;*******************&quot;)
+
+Mensaje = &quot;Hola Jose&quot;
+buscar_subcadena = Mensaje.find(&quot;Jose&quot;)
+print(buscar_subcadena)
+
+
+
+
+print(&quot;*******************&quot;)
+
+
+
+
+Mensaje = &quot;Hola Jose&quot;
+extraer_subcadena = Mensaje[1:8]
+print(extraer_subcadena)
+
+
+
+
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo principal</strong><p>Resumen del flujo del codigo y sus pasos esenciales.</p></div>\n<div><strong>Detalle clave</strong><p>Enfasis en la parte mas importante del tema.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Manipulacion de cadenas</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,84 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>53. DOM Texto y HTML</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 53</p>
+              <h2>DOM Texto y HTML</h2>
+              <p>DOM Texto y HTML</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Cadenas y metodos basicos</li>\n<li>Concatenacion e interpolacion</li>\n<li>Indices y longitud</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>const $whatisDOM = document.getElementById(&quot;que-es&quot;)
+
+let text = `El DOM (Document Object Model) es una interfaz de programaciÃ³n para los documentos HTML y XML. Proporciona una representaciÃ³n estructurada del documento como un Ã¡rbol de nodos, donde cada nodo representa un elemento, atributo o texto del documento. El DOM permite a los desarrolladores acceder y manipular el contenido, la estructura y el estilo de un documento de manera dinÃ¡mica utilizando lenguajes de programaciÃ³n como JavaScript. Con el DOM, puedes modificar el contenido de una pÃ¡gina web, agregar o eliminar elementos, cambiar estilos y responder a eventos del usuario, lo que hace que las pÃ¡ginas web sean interactivas y dinÃ¡micas.`;
+
+$whatisDOM.textContent = text;
+$whatisDOM.style.textAlign = &quot;center&quot;;
+$whatisDOM.style.padding = &quot;20px&quot;;
+$whatisDOM.style.backgroundColor = &quot;rgb(240, 240, 240)&quot;;
+$whatisDOM.style.borderRadius = &quot;10px&quot;;</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Seleccion</strong><p>Se obtiene un nodo con querySelector o getElementById antes de modificarlo.</p></div>\n<div><strong>Manipulacion</strong><p>Se ajustan clases, atributos o contenido para reflejar cambios en la vista.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Cadenas y metodos basicos</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

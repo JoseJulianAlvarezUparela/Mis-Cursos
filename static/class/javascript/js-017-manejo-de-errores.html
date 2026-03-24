@@ -1,0 +1,101 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>17. Manejo de errores</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 17</p>
+              <h2>Manejo de errores</h2>
+              <p>Manejo de errores</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Manejo de errores</li>\n<li>try/catch/finally</li>\n<li>Errores personalizados</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>try {
+    // CÃ³digo que puede generar un error
+    console.log(&quot;Intentando ejecutar el cÃ³digo...&quot;);
+    let result = 10 / 0; // Ejemplo de operaciÃ³n
+    console.log(&quot;Resultado:&quot;, result);
+} catch (error) {
+    // Manejo del error
+    console.error(&quot;OcurriÃ³ un error:&quot;, error.message);
+} finally {
+    // CÃ³digo que siempre se ejecuta
+    console.log(&quot;Finalizando la ejecuciÃ³n.&quot;);
+}
+
+// Lanzar un error personalizado
+
+console.log(&quot;---------------&quot;)
+
+try {
+    let edad = &quot;nuevo&quot;;
+    if (isNaN(edad)) {
+        throw new Error(&quot;La imput no es un nÃºmero vÃ¡lido.&quot;);
+    }
+    console.log(edad * edad);
+} catch (error) {
+    console.error(&quot;Error personalizado:&quot;, error.message);
+}</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Prevencion</strong><p>Se encapsulan bloques riesgosos para evitar fallos no controlados.</p></div>\n<div><strong>Respuesta</strong><p>Se muestran mensajes claros cuando ocurre un error.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Manejo de errores</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

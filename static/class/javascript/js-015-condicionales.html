@@ -1,0 +1,130 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>15. Condicionales</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 15</p>
+              <h2>Condicionales</h2>
+              <p>Condicionales</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>if / else / else if</li>\n<li>Operadores de comparacion</li>\n<li>Operadores logicos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>let edad = 18
+
+if (edad &gt;= 18) {
+    console.log(&quot;Eres mayor de edad&quot;)
+} else {
+    console.log(&quot;Eres menor de edad&quot;)
+}
+
+console.log(&quot;----- Otro ejemplo -----&quot;)
+
+if (edad &lt; 18) {
+    console.log(&quot;Eres mayor de edad&quot;)
+} else {
+    console.log(&quot;Eres menor de edad&quot;)
+}
+
+console.log(&quot;----------&quot;)
+
+let hora = 10
+if (hora &gt; 0 &amp;&amp; hora &lt;= 12) {                               // &amp;&amp; = and
+    console.log(&quot;Buenos dÃ­as&quot;)  
+} else if (hora &gt; 12 &amp;&amp; hora &lt;= 18) {
+    console.log(&quot;Buenas tardes&quot;)
+}   else if (hora &gt; 18 &amp;&amp; hora &lt;= 24) {
+    console.log(&quot;Buenas noches&quot;)
+}
+
+let dia = 3;
+
+switch (dia) {
+    case 1:
+        console.log(&quot;Hoy es lunes&quot;);
+        break;
+    case 2:
+        console.log(&quot;Hoy es martes&quot;);
+        break;
+    case 3:
+        console.log(&quot;Hoy es miÃ©rcoles&quot;);
+        break;
+    case 4:
+        console.log(&quot;Hoy es jueves&quot;);
+        break;
+    case 5:
+        console.log(&quot;Hoy es viernes&quot;);
+        break;
+    case 6:
+        console.log(&quot;Hoy es sÃ¡bado&quot;);
+        break;
+    case 7:
+        console.log(&quot;Hoy es domingo&quot;);
+        break;
+    default:
+        console.log(&quot;DÃ­a no vÃ¡lido&quot;);
+        break;
+}</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Decision</strong><p>El flujo se divide segun una condicion booleana.</p></div>\n<div><strong>Ramas</strong><p>Se cubren casos alternos con else/elif.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>if / else / else if</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>12. Arreglos</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 12</p>
+              <h2>Arreglos</h2>
+              <p>Arreglos</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Estructura de listas</li>\n<li>Metodos basicos (push, pop, map)</li>\n<li>Iteracion con forEach</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>const a = []
+console.log(a);
+
+console.log(&quot;-------------------&quot;);
+
+const miArreglo = [10, 20, 30, 40, 50];
+console.log(&quot;Arreglo completo:&quot;, miArreglo);
+
+console.log(miArreglo.length)
+console.log(miArreglo[0])
+console.log(miArreglo[4])
+
+const d = Array(5).fill(100)
+console.log(d);
+
+
+const colores = [&quot;Rojo&quot;, &quot;Verde&quot;, &quot;Azul&quot;];
+console.log(&quot;Colores:&quot;, colores);
+
+colores.push(&quot;Amarillo&quot;);
+console.log(&quot;DespuÃ©s de push:&quot;, colores);
+
+colores.pop();
+console.log(&quot;DespuÃ©s de pop:&quot;, colores);
+
+
+colores.forEach(function(e, index) {
+    console.log((`&lt;li id=&quot;${index}&quot; &gt;${e}&lt;/li&gt;`));
+});</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo principal</strong><p>Resumen del flujo del codigo y sus pasos esenciales.</p></div>\n<div><strong>Detalle clave</strong><p>Enfasis en la parte mas importante del tema.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Estructura de listas</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

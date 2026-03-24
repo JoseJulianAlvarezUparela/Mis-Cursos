@@ -1,0 +1,108 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>28. Objeto date</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 28</p>
+              <h2>Objeto date</h2>
+              <p>Objeto date</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Propiedades y metodos</li>\n<li>Notacion punto y corchetes</li>\n<li>Desestructuracion</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>// Ejemplo 1: Crear una nueva instancia de Date
+const fechaActual = new Date();
+console.log(&quot;Fecha y hora actual:&quot;, fechaActual);
+
+// Ejemplo 2: Obtener partes especÃ­ficas de la fecha
+console.log(&quot;AÃ±o:&quot;, fechaActual.getFullYear());
+console.log(&quot;Mes (0-11):&quot;, fechaActual.getMonth());
+console.log(&quot;DÃ­a del mes:&quot;, fechaActual.getDate());
+console.log(&quot;DÃ­a de la semana (0-6):&quot;, fechaActual.getDay());
+console.log(&quot;Hora:&quot;, fechaActual.getHours());
+console.log(&quot;Minutos:&quot;, fechaActual.getMinutes());
+console.log(&quot;Segundos:&quot;, fechaActual.getSeconds());
+
+// Ejemplo 3: Crear una fecha especÃ­fica
+const fechaEspecifica = new Date(2023, 9, 15, 10, 30, 0); // AÃ±o, Mes (0-11), DÃ­a, Hora, Minuto, Segundo
+console.log(&quot;Fecha especÃ­fica:&quot;, fechaEspecifica);
+
+// Ejemplo 4: Convertir una fecha a string
+console.log(&quot;Fecha en formato ISO:&quot;, fechaActual.toISOString());
+console.log(&quot;Fecha en formato local:&quot;, fechaActual.toLocaleString());
+console.log(&quot;Solo la fecha:&quot;, fechaActual.toLocaleDateString());
+console.log(&quot;Solo la hora:&quot;, fechaActual.toLocaleTimeString());
+
+// Ejemplo 5: Calcular la diferencia entre dos fechas
+const fechaInicio = new Date(2023, 0, 1);
+const fechaFin = new Date(2023, 11, 31);
+const diferenciaTiempo = fechaFin - fechaInicio; // Diferencia en milisegundos
+const diferenciaDias = diferenciaTiempo / (1000 * 60 * 60 * 24); // Convertir a dÃ­as
+console.log(&quot;Diferencia en dÃ­as:&quot;, diferenciaDias);
+
+// Ejemplo 6: Usar mÃ©todos estÃ¡ticos de Date
+console.log(&quot;Fecha actual (estÃ¡tico):&quot;, Date.now()); // Milisegundos desde 1 de enero de 1970
+console.log(&quot;Parsear una fecha:&quot;, Date.parse(&quot;2023-10-15T10:30:00Z&quot;));</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Clave-valor</strong><p>Se organiza la informacion con llaves para acceder rapidamente.</p></div>\n<div><strong>Lectura y actualizacion</strong><p>Se consultan y modifican valores por clave.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Propiedades y metodos</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

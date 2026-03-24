@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>29. Objeto math</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 29</p>
+              <h2>Objeto math</h2>
+              <p>Objeto math</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Numeros y precision</li>\n<li>Metodos Math comunes</li>\n<li>Redondeo y aleatorios</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>// Redondear un nÃºmero
+console.log(Math.round(4.7)); // 5
+console.log(Math.round(4.4)); // 4
+
+// Obtener el valor absoluto
+console.log(Math.abs(-10)); // 10
+
+// Potencias y raÃ­ces
+console.log(Math.pow(2, 3)); // 8 (2 elevado a la 3)
+console.log(Math.sqrt(16)); // 4 (raÃ­z cuadrada de 16)
+
+// NÃºmero aleatorio entre 0 y 1
+console.log(Math.random());
+
+// NÃºmero aleatorio entre un rango (ejemplo: entre 1 y 10)
+const randomInRange = Math.floor(Math.random() * (10 - 1 + 1)) + 1;
+console.log(randomInRange);
+
+// MÃ¡ximo y mÃ­nimo de una lista de nÃºmeros
+console.log(Math.max(1, 2, 3, 4, 5)); // 5
+console.log(Math.min(1, 2, 3, 4, 5)); // 1
+
+// Redondear hacia arriba o hacia abajo
+console.log(Math.ceil(4.1)); // 5
+console.log(Math.floor(4.9)); // 4
+
+// TrigonometrÃ­a
+console.log(Math.sin(Math.PI / 2)); // 1
+console.log(Math.cos(0)); // 1</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Clave-valor</strong><p>Se organiza la informacion con llaves para acceder rapidamente.</p></div>\n<div><strong>Lectura y actualizacion</strong><p>Se consultan y modifican valores por clave.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Numeros y precision</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

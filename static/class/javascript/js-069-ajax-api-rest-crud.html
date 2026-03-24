@@ -1,0 +1,187 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>69. AJAX API REST CRUD</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 69</p>
+              <h2>AJAX API REST CRUD</h2>
+              <p>AJAX API REST CRUD</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Operador rest para parametros</li>\n<li>Operador spread para copiar/expandir</li>\n<li>Uso en arrays y objetos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>
+const d = document,
+    $table = d.querySelector(&quot;.crud-table&quot;),
+    $form = d.querySelector(&quot;.crud-form&quot;),
+    $title = d.querySelector(&quot;.crud-title&quot;),
+    $template = d.getElementById(&quot;crud-template&quot;).content,
+    $fragment = d.createDocumentFragment();
+
+const ajax = (options) =&gt; {
+    let { url, method, success, error, data } = options;
+    const xhr = new XMLHttpRequest();
+
+    xhr.addEventListener(&quot;readystatechange&quot;, e =&gt; {
+    if (xhr.readyState !== 4) return;
+
+    if (xhr.status &gt;= 200 &amp;&amp; xhr.status &lt; 300) {
+        let json = JSON.parse(xhr.responseText);
+        success(json);
+    } else {
+        let message = xhr.statusText || &quot;OcurriÃ³ un error&quot;;
+        error(`Error ${xhr.status}: ${message}`);
+    }
+    });
+
+    xhr.open(method || &quot;GET&quot;, url);
+    xhr.setRequestHeader(&quot;Content-type&quot;, &quot;application/json; charset=utf-8&quot;);
+    xhr.send(JSON.stringify(data));
+}
+
+const getAll = () =&gt; {
+    ajax({
+    url: &quot;http://localhost:5555/santos&quot;,
+    success: (res) =&gt; {
+        console.log(res);
+
+        res.forEach(el =&gt; {
+        $template.querySelector(&quot;.name&quot;).textContent = el.nombre;
+        $template.querySelector(&quot;.constellation&quot;).textContent = el.constelacion;
+        $template.querySelector(&quot;.edit&quot;).dataset.id = el.id;
+        $template.querySelector(&quot;.edit&quot;).dataset.name = el.nombre;
+        $template.querySelector(&quot;.edit&quot;).dataset.constellation = el.constelacion;
+        $template.querySelector(&quot;.delete&quot;).dataset.id = el.id;
+
+        let $clone = d.importNode($template, true);
+        $fragment.appendChild($clone);
+        });
+
+        $table.querySelector(&quot;tbody&quot;).appendChild($fragment);
+    },
+    error: (err) =&gt; {
+        console.log(err);
+        $table.insertAdjacentHTML(&quot;afterend&quot;, `&lt;p&gt;&lt;b&gt;${err}&lt;/b&gt;&lt;/p&gt;`);
+    }
+    })
+}
+
+d.addEventListener(&quot;DOMContentLoaded&quot;, getAll);
+
+d.addEventListener(&quot;submit&quot;, e =&gt; {
+    if (e.target === $form) {
+    e.preventDefault();
+
+    if (!e.target.id.value) {
+        //Create - POST
+        ajax({
+        url: &quot;http://localhost:5555/santos&quot;,
+        method: &quot;POST&quot;,
+        success: (res) =&gt; location.reload(),
+        error: (err) =&gt; $form.insertAdjacentHTML(&quot;afterend&quot;, `&lt;p&gt;&lt;b&gt;${err}&lt;/b&gt;&lt;/p&gt;`),
+        data: {
+            nombre: e.target.nombre.value,
+            constelacion: e.target.constelacion.value
+        }
+        });
+    } else {
+        //Update - PUT
+        ajax({
+        url: `http://localhost:5555/santos/${e.target.id.value}`,
+        method: &quot;PUT&quot;,
+        success: (res) =&gt; location.reload(),
+        error: (err) =&gt; $form.insertAdjacentHTML(&quot;afterend&quot;, `&lt;p&gt;&lt;b&gt;${err}&lt;/b&gt;&lt;/p&gt;`),
+        data: {
+            nombre: e.target.nombre.value,
+            constelacion: e.target.constelacion.value
+        }
+        });
+    }
+    }
+});
+
+d.addEventListener(&quot;click&quot;, e =&gt; {
+    if (e.target.matches(&quot;.edit&quot;)) {
+    $title.textContent = &quot;Editar Santo&quot;;
+    $form.nombre.value = e.target.dataset.name;
+    $form.constelacion.value = e.target.dataset.constellation;
+    $form.id.value = e.target.dataset.id;
+    }
+
+    if (e.target.matches(&quot;.delete&quot;)) {
+    let isDelete = confirm(`Â¿EstÃ¡s seguro de eliminar el id ${e.target.dataset.id}?`);
+
+    if (isDelete) {
+        //Delete - DELETE
+        ajax({
+        url: `http://localhost:5555/santos/${e.target.dataset.id}`,
+        method: &quot;DELETE&quot;,
+        success: (res) =&gt; location.reload(),
+        error: (err) =&gt; alert(err)
+        });
+    }
+    }
+})</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Peticion</strong><p>Se realiza una solicitud HTTP y se procesa la respuesta.</p></div>\n<div><strong>Errores</strong><p>Se valida el status y se manejan fallos con catch o mensajes controlados.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Operador rest para parametros</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

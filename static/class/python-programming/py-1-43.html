@@ -1,0 +1,106 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1.43. El método items()</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">Python Programming · Clase 1.43</p>
+              <h2>El método items()</h2>
+              <p>El método items()</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/python-programming.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Diccionarios y pares clave-valor</li>\n<li>Metodos comunes</li>\n<li>Recorrido con for</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code># Se define un diccionario con tres pares de clave-valor.
+# Las claves son &quot;a&quot;, &quot;b&quot;, &quot;c&quot; y sus valores correspondientes son 1, 2, 3.
+diccionario = {&quot;a&quot;: 1, 
+               &quot;b&quot;: 2, 
+               &quot;c&quot;: 3
+               }
+
+# Se imprime el diccionario original para ver su contenido.
+print(diccionario)
+
+# El mÃ©todo .items() devuelve un objeto de tipo &quot;dict_items&quot;.
+# Este objeto es una vista dinÃ¡mica de los pares (clave, valor) del diccionario.
+# Cada par se representa como una tupla. Ej: ('a', 1)
+print(f&quot;\nLos items del diccionario son:\n {diccionario.items()}&quot;)
+print(&quot;Convierto los items en una lista:&quot;)
+
+# Para poder manipular los items como una lista (por ejemplo, acceder por Ã­ndice),
+# convertimos el objeto dict_items a una lista usando la funciÃ³n list().
+list_Items = list(diccionario.items())
+
+# Imprimimos la lista resultante. Ahora es una lista de tuplas.
+print(f&quot;La lista es: {list_Items}&quot;)
+
+# Como ya es una lista, podemos acceder a cada elemento (cada tupla) por su Ã­ndice.
+# El Ã­ndice 0 corresponde al primer par clave-valor.
+print(f&quot;El primer item es: {list_Items[0]}&quot;)
+# El Ã­ndice 1 corresponde al segundo.
+print(f&quot;El segundo item es: {list_Items[1]}&quot;)
+# Y asÃ­ sucesivamente.
+print(f&quot;El tercer item es: {list_Items[2]}&quot;)
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo principal</strong><p>Resumen del flujo del codigo y sus pasos esenciales.</p></div>\n<div><strong>Detalle clave</strong><p>Enfasis en la parte mas importante del tema.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Diccionarios y pares clave-valor</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,117 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>36. Asincronía y el Event Loop</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 36</p>
+              <h2>Asincronía y el Event Loop</h2>
+              <p>Asincronía y el Event Loop</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Asincronia en JavaScript</li>\n<li>Promesas y manejo de errores</li>\n<li>async/await y event loop</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>(() =&gt; {
+    console.log('Inicio');
+
+    function dos() {
+        console.log('Dos');
+    }
+
+    function uno() {
+        console.log('Uno');
+        dos();
+
+    }
+
+    uno();
+    console.log('Fin');
+})();
+
+console.log('------------------');
+
+
+// codigo asincrono
+
+(() =&gt; {
+    console.log('Inicio');
+
+    function dos() {
+        setTimeout(function() {
+            console.log('Dos');
+        }, 1000);
+    }
+
+    function uno() {
+        setTimeout(function() {
+            console.log('Uno');
+        }, 0);
+        dos();
+    }
+
+    uno();
+    console.log('Fin');
+    
+})()    </code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo asincrono</strong><p>Se orquesta el orden de ejecucion sin bloquear el hilo principal.</p></div>\n<div><strong>Manejo</strong><p>Se controlan resultados y errores con then/catch o try/catch.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Asincronia en JavaScript</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

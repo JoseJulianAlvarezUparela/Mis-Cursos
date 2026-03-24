@@ -1,0 +1,192 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>71. AJAX CRUD axios</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 71</p>
+              <h2>AJAX CRUD axios</h2>
+              <p>AJAX CRUD axios</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Consumo de APIs</li>\n<li>Peticiones HTTP</li>\n<li>Manejo de respuestas y errores</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>
+const d = document,
+      $table = d.querySelector(&quot;.crud-table&quot;),
+      $form = d.querySelector(&quot;.crud-form&quot;),
+      $title = d.querySelector(&quot;.crud-title&quot;),
+      $template = d.getElementById(&quot;crud-template&quot;).content,
+      $fragment = d.createDocumentFragment();
+
+    const getAll = async () =&gt; {
+      try {
+        let res = await axios.get(&quot;http://localhost:3000/santos&quot;),
+          json = await res.data;
+
+        console.log(json);
+
+        json.forEach(el =&gt; {
+          $template.querySelector(&quot;.name&quot;).textContent = el.nombre;
+          $template.querySelector(&quot;.constellation&quot;).textContent = el.constelacion;
+          $template.querySelector(&quot;.edit&quot;).dataset.id = el.id;
+          $template.querySelector(&quot;.edit&quot;).dataset.name = el.nombre;
+          $template.querySelector(&quot;.edit&quot;).dataset.constellation = el.constelacion;
+          $template.querySelector(&quot;.delete&quot;).dataset.id = el.id;
+
+          let $clone = d.importNode($template, true);
+          $fragment.appendChild($clone);
+        });
+
+        $table.querySelector(&quot;tbody&quot;).appendChild($fragment);
+      } catch (err) {
+        let message = err.statusText || &quot;OcurriÃ³ un error&quot;;
+        $table.insertAdjacentHTML(&quot;afterend&quot;, `&lt;p&gt;&lt;b&gt;Error ${err.status}: ${message}&lt;/b&gt;&lt;/p&gt;`);
+      }
+    }
+
+    d.addEventListener(&quot;DOMContentLoaded&quot;, getAll);
+
+    d.addEventListener(&quot;submit&quot;, async e =&gt; {
+      if (e.target === $form) {
+        e.preventDefault();
+
+        if (!e.target.id.value) {
+          //Create - POST
+          try {
+            let options = {
+              method: &quot;POST&quot;,
+              headers: {
+                &quot;Content-type&quot;: &quot;application/json; charset=utf-8&quot;
+              },
+              data: JSON.stringify({
+                nombre: e.target.nombre.value,
+                constelacion: e.target.constelacion.value
+              })
+            },
+              res = await axios(&quot;http://localhost:3000/santos&quot;, options),
+              json = await res.data;
+
+            location.reload();
+          } catch (err) {
+            let message = err.statusText || &quot;OcurriÃ³ un error&quot;;
+            $form.insertAdjacentHTML(&quot;afterend&quot;, `&lt;p&gt;&lt;b&gt;Error ${err.status}: ${message}&lt;/b&gt;&lt;/p&gt;`);
+          }
+        } else {
+          //Update - PUT
+          try {
+            let options = {
+              method: &quot;PUT&quot;,
+              headers: {
+                &quot;Content-type&quot;: &quot;application/json; charset=utf-8&quot;
+              },
+              data: JSON.stringify({
+                nombre: e.target.nombre.value,
+                constelacion: e.target.constelacion.value
+              })
+            },
+              res = await axios(`http://localhost:3000/santos/${e.target.id.value}`, options),
+              json = await res.data;
+
+            location.reload();
+          } catch (err) {
+            let message = err.statusText || &quot;OcurriÃ³ un error&quot;;
+            $form.insertAdjacentHTML(&quot;afterend&quot;, `&lt;p&gt;&lt;b&gt;Error ${err.status}: ${message}&lt;/b&gt;&lt;/p&gt;`);
+          }
+        }
+      }
+    });
+
+    d.addEventListener(&quot;click&quot;, async e =&gt; {
+      if (e.target.matches(&quot;.edit&quot;)) {
+        $title.textContent = &quot;Editar Santo&quot;;
+        $form.nombre.value = e.target.dataset.name;
+        $form.constelacion.value = e.target.dataset.constellation;
+        $form.id.value = e.target.dataset.id;
+      }
+
+      if (e.target.matches(&quot;.delete&quot;)) {
+        let isDelete = confirm(`Â¿EstÃ¡s seguro de eliminar el id ${e.target.dataset.id}?`);
+
+        if (isDelete) {
+          //Delete - DELETE
+          try {
+            let options = {
+              method: &quot;DELETE&quot;,
+              headers: {
+                &quot;Content-type&quot;: &quot;application/json; charset=utf-8&quot;
+              }
+            },
+              res = await axios(`http://localhost:3000/santos/${e.target.dataset.id}`, options),
+              json = await res.data;
+
+            location.reload();
+          } catch (err) {
+            let message = err.statusText || &quot;OcurriÃ³ un error&quot;;
+            alert(`Error ${err.status}: ${message}`);
+          }
+        }
+      }
+    });</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Peticion</strong><p>Se realiza una solicitud HTTP y se procesa la respuesta.</p></div>\n<div><strong>Errores</strong><p>Se valida el status y se manejan fallos con catch o mensajes controlados.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Consumo de APIs</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

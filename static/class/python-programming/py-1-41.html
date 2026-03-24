@@ -1,0 +1,113 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1.41. Diccionarios en pyrhon</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">Python Programming · Clase 1.41</p>
+              <h2>Diccionarios en pyrhon</h2>
+              <p>Diccionarios en pyrhon</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/python-programming.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Diccionarios y pares clave-valor</li>\n<li>Metodos comunes</li>\n<li>Recorrido con for</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code># Un diccionario es una estructura de datos que almacena pares clave-valor.
+# Las claves deben ser Ãºnicas e inmutables (como cadenas, nÃºmeros o tuplas),
+# mientras que los valores pueden ser de cualquier tipo.
+
+# CreaciÃ³n de un diccionario vacÃ­o
+diccionario_vacio = {}
+print(f&quot;El diccionario esta vacio: {diccionario_vacio}&quot;)
+print(&quot;&quot;)
+
+# Diccionario homogÃ©neo: todos los valores son del mismo tipo (en este caso, enteros).
+diccionario_edades = {&quot;Juan&quot;: 25,
+                         &quot;Lucia&quot;: 30,
+                         &quot;Pedro&quot;: 35}
+
+print(f&quot;El diccionario de las edades es: {diccionario_edades}&quot;)
+
+# Diccionario heterogÃ©neo: los valores son de diferentes tipos (cadena y entero).
+diccionario_fechas = {&quot;Name&quot;: &quot;Brenda&quot;,
+                      &quot;Apellido&quot;: &quot;Sanchez&quot;,
+                      &quot;Edad&quot;: 28,}
+
+print(f&quot;El diccionario de las fechas es: {diccionario_fechas}&quot;)
+print(f&quot;&quot;)
+
+# Un diccionario con claves nÃºmericas 
+
+diccionario_numerico = {4: 1,
+                        5: 2,
+                        6: 3,}
+print(f&quot;El diccionario con clves nÃºmericas es: {diccionario_numerico}&quot;)
+print(&quot;&quot;)
+
+# Un diccionario con claves repetidas 
+
+diccionario = { 1: 23,
+               &quot;Juan&quot;: 25,
+               -2: &quot;Hola&quot;}
+print(f&quot;El diccionario con claves repetidas es: {diccionario}&quot;)</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Clave-valor</strong><p>Se organiza la informacion con llaves para acceder rapidamente.</p></div>\n<div><strong>Lectura y actualizacion</strong><p>Se consultan y modifican valores por clave.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Diccionarios y pares clave-valor</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

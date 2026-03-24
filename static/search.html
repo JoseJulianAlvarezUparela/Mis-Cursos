@@ -1,0 +1,50 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buscar</title>
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="./index.html">Inicio</a><a class="navbtn" href="./courses.html">Cursos</a><a class="navbtn" href="./topics.html">Temas</a><a class="navbtn is-active" href="./search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+      <main class="view">
+        <section class="panel">
+          <h3>Buscar clases</h3>
+          <p>Escribe un tema, concepto o nombre de clase.</p>
+          <input id="searchInput" type="search" placeholder="Ej: template strings, listas, DOM" />
+        </section>
+        <section class="search-results">
+          <div class="section__header">
+            <h3>Resultados</h3>
+            <p id="searchSummary">---</p>
+          </div>
+          <div id="searchResults" class="card-grid"></div>
+        </section>
+      </main>
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../assets/static.js"></script>
+  </body>
+</html>
+
+

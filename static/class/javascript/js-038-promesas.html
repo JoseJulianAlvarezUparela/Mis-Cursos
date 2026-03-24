@@ -1,0 +1,119 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>38. Promesas</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 38</p>
+              <h2>Promesas</h2>
+              <p>Promesas</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Asincronia en JavaScript</li>\n<li>Promesas y manejo de errores</li>\n<li>async/await y event loop</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>function cuadradoPromise(value){
+
+    if (typeof value !== 'number') {
+        return Promise.reject(`Error, el valor &quot;${value}&quot; no es un nÃºmero`);
+    }
+    
+    return new Promise((resolve, reject) =&gt; {
+
+    setTimeout(() =&gt; {
+        resolve({
+            valor: value,
+            resultado: value * value
+        })
+    }, 0 | Math.random() * 500);
+    })
+}
+
+cuadradoPromise(0)
+.then((obj) =&gt; {
+    console.log(obj);
+    console.log('Inicia Promise');
+    console.log(`Promise: ${obj.valor}, ${obj.resultado}`);
+    return obj;
+})
+.then(obj =&gt; {
+    console.log(`Promise: ${obj.valor}, ${obj.resultado}`);
+    return cuadradoPromise(2);
+})
+.then(obj =&gt; {
+    console.log(`Promise: ${obj.valor}, ${obj.resultado}`);
+    return cuadradoPromise(3);
+})
+.then(obj =&gt; {
+    console.log(`Promise: ${obj.valor}, ${obj.resultado}`);
+    return cuadradoPromise(4);
+})
+.then(obj =&gt; {
+    console.log(`Promise: ${obj.valor}, ${obj.resultado}`);
+    console.log('Termina Promise');
+})
+
+.catch(error =&gt; {
+    console.error('Error en promesa:', error);
+});</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo asincrono</strong><p>Se orquesta el orden de ejecucion sin bloquear el hilo principal.</p></div>\n<div><strong>Manejo</strong><p>Se controlan resultados y errores con then/catch o try/catch.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Asincronia en JavaScript</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

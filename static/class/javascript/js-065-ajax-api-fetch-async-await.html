@@ -1,0 +1,112 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>65. AJAX API Fetch + Async-Await</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 65</p>
+              <h2>AJAX API Fetch + Async-Await</h2>
+              <p>AJAX API Fetch + Async-Await</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Asincronia en JavaScript</li>\n<li>Promesas y manejo de errores</li>\n<li>async/await y event loop</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>// AJAX: API Fetch + Async-Await con JSONPlaceholder
+
+(async () =&gt; {
+    // FunciÃ³n asincrÃ³nica para obtener usuarios
+    async function obtenerUsuarios() {
+        try {
+            const respuesta = await fetch('https://jsonplaceholder.typicode.com/users');
+            
+            if (!respuesta.ok) {
+                throw new Error(`Error HTTP: ${respuesta.status}`);
+            }
+            
+            const usuarios = await respuesta.json();
+            console.log('Usuarios obtenidos:', usuarios);
+            mostrarUsuarios(usuarios);
+            
+        } catch (error) {
+            console.error('Error al obtener usuarios:', error);
+        }
+    }
+
+    // FunciÃ³n para mostrar usuarios en el DOM
+    function mostrarUsuarios(usuarios) {
+        const contenedor = document.getElementById('usuarios') || document.body;
+        contenedor.innerHTML = '';
+        
+        usuarios.forEach(usuario =&gt; {
+            const div = document.createElement('div');
+            div.className = 'usuario';
+            div.innerHTML = `&lt;h3&gt;${usuario.name}&lt;/h3&gt;&lt;p&gt;Email: ${usuario.email}&lt;/p&gt;`;
+            contenedor.appendChild(div);
+        });
+    }
+
+    // Llamar a las funciones
+    await obtenerUsuarios();
+})();</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Peticion</strong><p>Se realiza una solicitud HTTP y se procesa la respuesta.</p></div>\n<div><strong>Errores</strong><p>Se valida el status y se manejan fallos con catch o mensajes controlados.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Asincronia en JavaScript</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

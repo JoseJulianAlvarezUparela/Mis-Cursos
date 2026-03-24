@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1. Introducción</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 1</p>
+              <h2>Introducción</h2>
+              <p>Introducción</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Concepto principal del tema</li>\n<li>Uso basico en JavaScript</li>\n<li>Ejemplos practicos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>// // historia de js
+// /*
+// JavaScript fue creado en 1995 por Brendan Eich en Netscape Communications Corporation.
+// Originalmente se llamÃ³ LiveScript, pero se renombrÃ³ a JavaScript para aprovechar la popularidad de Java.
+// Fue diseÃ±ado para ser un lenguaje de scripting ligero para hacer las pÃ¡ginas web interactivas.
+// En 1997, JavaScript fue estandarizado por ECMA International bajo el nombre de ECMAScript.
+// Desde entonces, ha evolucionado significativamente, con nuevas versiones de ECMAScript lanzadas anualmente.
+// Hoy en dÃ­a, JavaScript es uno de los lenguajes de programaciÃ³n mÃ¡s populares y se utiliza no solo en el navegador,
+// sino tambiÃ©n en el lado del servidor (Node.js), aplicaciones mÃ³viles (React Native), y mucho mÃ¡s.
+// */
+// // CaracterÃ­sticas de JavaScript
+// /*
+// - Lenguaje interpretado o Just-in-time compilado: No necesita un compilador tradicional, se ejecuta directamente.
+// - Basado en prototipos: A diferencia de los lenguajes basados en clases, JavaScript usa prototipos para la herencia.
+// - DinÃ¡micamente tipado: Las variables no tienen un tipo fijo, pueden cambiar de tipo durante la ejecuciÃ³n.
+// - DÃ©bilmente tipado: Permite conversiones de tipo implÃ­citas, lo que a veces puede llevar a comportamientos inesperados.
+// - Multiparadigma: Soporta programaciÃ³n orientada a objetos, programaciÃ³n funcional y programaciÃ³n imperativa.
+// - Concurrencia basada en un modelo de eventos: Utiliza un &quot;event loop&quot; para manejar operaciones asÃ­ncronas sin bloquear el hilo principal.
+// - VersÃ¡til: Se ejecuta en el navegador, en el servidor (Node.js), en aplicaciones de escritorio (Electron) y mÃ³viles (React Native).
+// */
+
+// // GramÃ¡tica bÃ¡sica de JavaScript
+
+// // 1. Comentarios:
+// // Comentario de una sola lÃ­nea
+
+// /*
+//   Comentario
+//   de
+//   mÃºltiples
+//   lÃ­neas
+// */
+
+// // 2. Variables:
+// // DeclaraciÃ³n con 'var' (antiguo, con hoisting y scope de funciÃ³n)
+// var nombre = &quot;Juan&quot;;
+// console.log(nombre);
+
+// // DeclaraciÃ³n con 'let' (moderno, scope de bloque, reasignable)
+// let edad = 30;
+// console.log(edad);
+// edad = 31;
+// console.log(edad);
+
+// // DeclaraciÃ³n con 'const' (moderno, scope de bloque, no reasignable)
+// const PI = 3.14159;
+// console.log(PI);
+// // PI = 3.14; // Esto causarÃ­a un error: Assignment to constant variable.
+
+// // 3. Tipos de datos (primitivos):
+// let stringVar = &quot;Hola Mundo&quot;; // String
+// let numberVar = 100; // Number (enteros y flotantes)
+// let booleanVar = true; // Boolean (true o false)
+// let undefinedVar; // Undefined (variable declarada pero sin valor asignado)
+// let nullVar = null; // Null (ausencia intencional de cualquier valor de objeto)
+// let symbolVar = Symbol('id'); // Symbol (
+
+
+let Numero = 10
+console.log(Numero)
+
+let MiNombre = &quot;Jose&quot;
+console.log(MiNombre)</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo principal</strong><p>Resumen del flujo del codigo y sus pasos esenciales.</p></div>\n<div><strong>Detalle clave</strong><p>Enfasis en la parte mas importante del tema.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Concepto principal del tema</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

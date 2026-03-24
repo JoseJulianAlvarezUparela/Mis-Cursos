@@ -1,0 +1,101 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>51. DOM Estilos y Variables CSS</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 51</p>
+              <h2>DOM Estilos y Variables CSS</h2>
+              <p>DOM Estilos y Variables CSS</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Declaracion con var, let y const</li>\n<li>Scope y reasignacion</li>\n<li>Buenas practicas de nombres</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>const $linkDOM = document.querySelector(&quot;.link-dom&quot;);
+
+console.log($linkDOM.style);
+console.log($linkDOM.getAttribute(&quot;style&quot;));
+console.log(getComputedStyle($linkDOM).getPropertyValue(&quot;background-color&quot;));
+
+$linkDOM.style.setProperty(&quot;text-decoration&quot;, &quot;none&quot;);
+$linkDOM.style.setProperty(&quot;padding&quot;, &quot;10px 20px&quot;);
+$linkDOM.style.setProperty(&quot;width&quot;, &quot;fit-content&quot;);
+$linkDOM.style.setProperty(&quot;border-radius&quot;, &quot;10px&quot;);
+$linkDOM.style.setProperty(&quot;font-family&quot;, &quot;Arial, Helvetica, sans-serif&quot;);
+
+$linkDOM.style.backgroundColor = &quot;#00a7de&quot;;
+$linkDOM.style.color = &quot;#fff&quot;;
+
+const $html = document.documentElement,
+      $body = document.body;
+
+let DarkColor = getComputedStyle($html).getPropertyValue(&quot;--color-terciario&quot;),
+    LightColor = getComputedStyle($html).getPropertyValue(&quot;--color-texto&quot;);
+
+$body.style.backgroundColor = LightColor;
+$body.style.color = DarkColor;
+
+$html.style.setProperty(&quot;--color-terciario&quot;, LightColor);
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Seleccion</strong><p>Se obtiene un nodo con querySelector o getElementById antes de modificarlo.</p></div>\n<div><strong>Manipulacion</strong><p>Se ajustan clases, atributos o contenido para reflejar cambios en la vista.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Declaracion con var, let y const</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+

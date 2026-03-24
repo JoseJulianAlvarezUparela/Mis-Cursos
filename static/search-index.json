@@ -1,0 +1,1253 @@
+﻿[
+    {
+        "title":  "Matrices con el ciclo for",
+        "topic":  "Matrices con el ciclo for",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-39",
+        "number":  "1.39",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "El bucle for y la clase range()",
+        "topic":  "El bucle for y la clase range()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-23",
+        "number":  "1.23",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Tuplas y el ciclo for",
+        "topic":  "Tuplas y el ciclo for",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-61",
+        "number":  "1.61",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Diccionarios y el ciclo for",
+        "topic":  "Diccionarios y el ciclo for",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-56",
+        "number":  "1.56",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Sentencias break y continue con while",
+        "topic":  "Sentencias break y continue con while",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-18",
+        "number":  "1.18",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Bucle o ciclo while",
+        "topic":  "Bucle o ciclo while",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-17",
+        "number":  "1.17",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Ciclo for",
+        "topic":  "Ciclo for",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-22",
+        "number":  "1.22",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Concatenación en Python 3 con el método format",
+        "topic":  "Concatenación en Python 3 con el método format",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-20",
+        "number":  "1.20",
+        "block":  "Bucles"
+    },
+    {
+        "title":  "Manipulación de cadenas de caracteres",
+        "topic":  "Manipulación de cadenas de caracteres",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-3",
+        "number":  "1.3",
+        "block":  "Cadenas"
+    },
+    {
+        "title":  "Concatenación en Python con f-Strings",
+        "topic":  "Concatenación en Python con f-Strings",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-21",
+        "number":  "1.21",
+        "block":  "Cadenas"
+    },
+    {
+        "title":  "Modificar y agregar elementos a un diccionario",
+        "topic":  "Modificar y agregar elementos a un diccionario",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-48",
+        "number":  "1.48",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Modificar los elementos de una lista",
+        "topic":  "Modificar los elementos de una lista",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-26",
+        "number":  "1.26",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Diferencia Simétrica – El método symmetric_difference",
+        "topic":  "Diferencia Simétrica – El método symmetric_difference",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-69",
+        "number":  "1.69",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Diferencia de conjuntos – El método difference()",
+        "topic":  "Diferencia de conjuntos – El método difference()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-68",
+        "number":  "1.68",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Sentencias condicionales compuestas en Python (if - else)",
+        "topic":  "Sentencias condicionales compuestas en Python (if - else)",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-11",
+        "number":  "1.11",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Sentencias condicionales simples en Python (if)",
+        "topic":  "Sentencias condicionales simples en Python (if)",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-10",
+        "number":  "1.10",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Sentencias condicionales anidadas en Python",
+        "topic":  "Sentencias condicionales anidadas en Python",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-13",
+        "number":  "1.13",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "Sentencias condicionales múltiples en Python (elif)",
+        "topic":  "Sentencias condicionales múltiples en Python (elif)",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-12",
+        "number":  "1.12",
+        "block":  "Condicionales"
+    },
+    {
+        "title":  "El método union()",
+        "topic":  "El método union()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-66",
+        "number":  "1.66",
+        "block":  "Conjuntos"
+    },
+    {
+        "title":  "Intersección de conjuntos – El método intersection()",
+        "topic":  "Intersección de conjuntos – El método intersection()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-67",
+        "number":  "1.67",
+        "block":  "Conjuntos"
+    },
+    {
+        "title":  "Conjuntos la funcion set.",
+        "topic":  "Conjuntos la funcion set.",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-64",
+        "number":  "1.64",
+        "block":  "Conjuntos"
+    },
+    {
+        "title":  "Subconjuntos – El método issubset()",
+        "topic":  "Subconjuntos – El método issubset()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-65",
+        "number":  "1.65",
+        "block":  "Conjuntos"
+    },
+    {
+        "title":  "El método get()",
+        "topic":  "El método get()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-51",
+        "number":  "1.51",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "El método fromkeys()",
+        "topic":  "El método fromkeys()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-50",
+        "number":  "1.50",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "El método update()",
+        "topic":  "El método update()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-55",
+        "number":  "1.55",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "El método setdefault()",
+        "topic":  "El método setdefault()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-54",
+        "number":  "1.54",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "El método keys()",
+        "topic":  "El método keys()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-45",
+        "number":  "1.45",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "Acceder a los elementos de un diccionario",
+        "topic":  "Acceder a los elementos de un diccionario",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-42",
+        "number":  "1.42",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "Diccionarios en pyrhon",
+        "topic":  "Diccionarios en pyrhon",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-41",
+        "number":  "1.41",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "El método values()",
+        "topic":  "El método values()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-44",
+        "number":  "1.44",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "El método items()",
+        "topic":  "El método items()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-43",
+        "number":  "1.43",
+        "block":  "Diccionarios"
+    },
+    {
+        "title":  "La función len()",
+        "topic":  "La función len()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-19",
+        "number":  "1.19",
+        "block":  "Funciones"
+    },
+    {
+        "title":  "Tipos de datos",
+        "topic":  "Tipos de datos",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-6",
+        "number":  "1.6",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "El método copy()",
+        "topic":  "El método copy()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-49",
+        "number":  "1.49",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Entrada de datos desde el teclado",
+        "topic":  "Entrada de datos desde el teclado",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-9",
+        "number":  "1.9",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "La función tuple()",
+        "topic":  "La función tuple()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-62",
+        "number":  "1.62",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "El método clear()",
+        "topic":  "El método clear()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-47",
+        "number":  "1.47",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Parámetros end y sep",
+        "topic":  "Parámetros end y sep",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-16",
+        "number":  "1.16",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "HolaMundo",
+        "topic":  "HolaMundo",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-1",
+        "number":  "1.1",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Palabras reservadas",
+        "topic":  "Palabras reservadas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-4",
+        "number":  "1.4",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Tipos de datos",
+        "topic":  "Tipos de datos",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-2",
+        "number":  "1.2",
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Constructor list() – Convertir objetos a listas",
+        "topic":  "Constructor list() – Convertir objetos a listas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-36",
+        "number":  "1.36",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Listas anidadas",
+        "topic":  "Listas anidadas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-37",
+        "number":  "1.37",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Concatenar listas – Método extend()",
+        "topic":  "Concatenar listas – Método extend()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-34",
+        "number":  "1.34",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Sumar los elementos de una lista – Método sum()",
+        "topic":  "Sumar los elementos de una lista – Método sum()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-35",
+        "number":  "1.35",
+        "block":  "Listas"
+    },
+    {
+        "title":  "El método popitem()",
+        "topic":  "El método popitem()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-52",
+        "number":  "1.52",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Cómo utilizar el método pop() con diccionarios",
+        "topic":  "Cómo utilizar el método pop() con diccionarios",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-53",
+        "number":  "1.53",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Matrices con listas anidadas",
+        "topic":  "Matrices con listas anidadas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-38",
+        "number":  "1.38",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Suma de matrices",
+        "topic":  "Suma de matrices",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-40",
+        "number":  "1.40",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Buscar elementos en una lista – Método index()",
+        "topic":  "Buscar elementos en una lista – Método index()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-33",
+        "number":  "1.33",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Agregar elementos a una lista – Método append()",
+        "topic":  "Agregar elementos a una lista – Método append()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-27",
+        "number":  "1.27",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Insertar elementos a una lista - Método insert()",
+        "topic":  "Insertar elementos a una lista - Método insert()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-28",
+        "number":  "1.28",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Listas",
+        "topic":  "Listas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-24",
+        "number":  "1.24",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Acceder a los elementos de una lista",
+        "topic":  "Acceder a los elementos de una lista",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-25",
+        "number":  "1.25",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Método reverse()",
+        "topic":  "Método reverse()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-31",
+        "number":  "1.31",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Ordenar elementos de una lista – Método sort()",
+        "topic":  "Ordenar elementos de una lista – Método sort()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-32",
+        "number":  "1.32",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Eliminar elementos de una lista - Método pop()",
+        "topic":  "Eliminar elementos de una lista - Método pop()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-29",
+        "number":  "1.29",
+        "block":  "Listas"
+    },
+    {
+        "title":  "Eliminar elementos de una lista - Método remove()",
+        "topic":  "Eliminar elementos de una lista - Método remove()",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-30",
+        "number":  "1.30",
+        "block":  "Listas"
+    },
+    {
+        "title":  "OPeradores Aritmeticos",
+        "topic":  "OPeradores Aritmeticos",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-5",
+        "number":  "1.5",
+        "block":  "Operadores"
+    },
+    {
+        "title":  "Operadores lógicos en Python",
+        "topic":  "Operadores lógicos en Python",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-15",
+        "number":  "1.15",
+        "block":  "Operadores"
+    },
+    {
+        "title":  "Operadores relacionales en Python",
+        "topic":  "Operadores relacionales en Python",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-14",
+        "number":  "1.14",
+        "block":  "Operadores"
+    },
+    {
+        "title":  "Inmutabilidad de una tupla",
+        "topic":  "Inmutabilidad de una tupla",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-60",
+        "number":  "1.60",
+        "block":  "Tuplas"
+    },
+    {
+        "title":  "Concatenación de tuplas",
+        "topic":  "Concatenación de tuplas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-63",
+        "number":  "1.63",
+        "block":  "Tuplas"
+    },
+    {
+        "title":  "Elementos de una tupla (operador de segmentación)",
+        "topic":  "Elementos de una tupla (operador de segmentación)",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-59",
+        "number":  "1.59",
+        "block":  "Tuplas"
+    },
+    {
+        "title":  "Tuplas",
+        "topic":  "Tuplas",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-57",
+        "number":  "1.57",
+        "block":  "Tuplas"
+    },
+    {
+        "title":  "Acceder a los elementos de una tupla",
+        "topic":  "Acceder a los elementos de una tupla",
+        "courseName":  "Python Programming",
+        "courseId":  "python-programming",
+        "classId":  "py-1-58",
+        "number":  "1.58",
+        "block":  "Tuplas"
+    },
+    {
+        "title":  "AJAX API REST Introducción",
+        "topic":  "AJAX API REST Introducción",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-068-ajax-api-rest-introducci-n",
+        "number":  68,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX Librería Axios + Async-Await",
+        "topic":  "AJAX Librería Axios + Async-Await",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-067-ajax-librer-a-axios-async-await",
+        "number":  67,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX API REST CRUD",
+        "topic":  "AJAX API REST CRUD",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-069-ajax-api-rest-crud",
+        "number":  69,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX CRUD axios",
+        "topic":  "AJAX CRUD axios",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-071-ajax-crud-axios",
+        "number":  71,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX CRUD con Fetch",
+        "topic":  "AJAX CRUD con Fetch",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-070-ajax-crud-con-fetch",
+        "number":  70,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX Objeto XMLHttpRequest",
+        "topic":  "AJAX Objeto XMLHttpRequest",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-063-ajax-objeto-xmlhttprequest",
+        "number":  63,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX Introducción",
+        "topic":  "AJAX Introducción",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-062-ajax-introducci-n",
+        "number":  62,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX Api Fetch",
+        "topic":  "AJAX Api Fetch",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-064-ajax-api-fetch",
+        "number":  64,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX Librería Axios",
+        "topic":  "AJAX Librería Axios",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-066-ajax-librer-a-axios",
+        "number":  66,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "AJAX API Fetch + Async-Await",
+        "topic":  "AJAX API Fetch + Async-Await",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-065-ajax-api-fetch-async-await",
+        "number":  65,
+        "block":  "AJAX"
+    },
+    {
+        "title":  "Promesas",
+        "topic":  "Promesas",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-038-promesas",
+        "number":  38,
+        "block":  "Asincronia"
+    },
+    {
+        "title":  "Async - Await",
+        "topic":  "Async - Await",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-039-async-await",
+        "number":  39,
+        "block":  "Asincronia"
+    },
+    {
+        "title":  "Callbacks",
+        "topic":  "Callbacks",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-037-callbacks",
+        "number":  37,
+        "block":  "Asincronia"
+    },
+    {
+        "title":  "Temporizadores (setTimeout \u0026 setInterval)",
+        "topic":  "Temporizadores (setTimeout \u0026 setInterval)",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-035-temporizadores-settimeout-setinterval",
+        "number":  35,
+        "block":  "Asincronia"
+    },
+    {
+        "title":  "Asincronía y el Event Loop",
+        "topic":  "Asincronía y el Event Loop",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-036-asincron-a-y-el-event-loop",
+        "number":  36,
+        "block":  "Asincronia"
+    },
+    {
+        "title":  "DOM Manejadores de eventos",
+        "topic":  "DOM Manejadores de eventos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-058-dom-manejadores-de-eventos",
+        "number":  58,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Modificando elementos",
+        "topic":  "DOM Modificando elementos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-057-dom-modificando-elementos",
+        "number":  57,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Creando Elementos y Fragmentos",
+        "topic":  "DOM Creando Elementos y Fragmentos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-055-dom-creando-elementos-y-fragmentos",
+        "number":  55,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM stopPropagation \u0026 preventDefault",
+        "topic":  "DOM stopPropagation \u0026 preventDefault",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-061-dom-stoppropagation-preventdefault",
+        "number":  61,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Flujo de eventos (burbuja y captura)",
+        "topic":  "DOM Flujo de eventos (burbuja y captura)",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-060-dom-flujo-de-eventos-burbuja-y-captura",
+        "number":  60,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Eventos con parametros y remover eventos",
+        "topic":  "DOM Eventos con parametros y remover eventos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-059-dom-eventos-con-parametros-y-remover-eventos",
+        "number":  59,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Traversing Recorriendo el DOM",
+        "topic":  "DOM Traversing Recorriendo el DOM",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-054-dom-traversing-recorriendo-el-dom",
+        "number":  54,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Nodos, Elementos y Selectores",
+        "topic":  "DOM Nodos, Elementos y Selectores",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-050-dom-nodos-elementos-y-selectores",
+        "number":  50,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Atributos y Data-Attributes",
+        "topic":  "DOM Atributos y Data-Attributes",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-049-dom-atributos-y-data-attributes",
+        "number":  49,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Introduccion",
+        "topic":  "DOM Introduccion",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-048-dom-introduccion",
+        "number":  48,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Texto y HTML",
+        "topic":  "DOM Texto y HTML",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-053-dom-texto-y-html",
+        "number":  53,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Clases CSS",
+        "topic":  "DOM Clases CSS",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-052-dom-clases-css",
+        "number":  52,
+        "block":  "DOM"
+    },
+    {
+        "title":  "DOM Estilos y Variables CSS",
+        "topic":  "DOM Estilos y Variables CSS",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-051-dom-estilos-y-variables-css",
+        "number":  51,
+        "block":  "DOM"
+    },
+    {
+        "title":  "WeakSets \u0026 WeakMaps",
+        "topic":  "WeakSets \u0026 WeakMaps",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-043-weaksets-weakmaps",
+        "number":  43,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Sets",
+        "topic":  "Sets",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-042-sets",
+        "number":  42,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Generators",
+        "topic":  "Generators",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-045-generators",
+        "number":  45,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Iterables \u0026 Iterators",
+        "topic":  "Iterables \u0026 Iterators",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-044-iterables-iterators",
+        "number":  44,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Métodos estáticos, getters y setters",
+        "topic":  "Métodos estáticos, getters y setters",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-026-m-todos-est-ticos-getters-y-setters",
+        "number":  26,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Objetos iterables",
+        "topic":  "Objetos iterables",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-020-objetos-iterables",
+        "number":  20,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Maps",
+        "topic":  "Maps",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-041-maps",
+        "number":  41,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Symbols",
+        "topic":  "Symbols",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-040-symbols",
+        "number":  40,
+        "block":  "Estructuras avanzadas"
+    },
+    {
+        "title":  "Objeto date",
+        "topic":  "Objeto date",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-028-objeto-date",
+        "number":  28,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Objeto console",
+        "topic":  "Objeto console",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-027-objeto-console",
+        "number":  27,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Operador de Cortocircuito",
+        "topic":  "Operador de Cortocircuito",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-030-operador-de-cortocircuito",
+        "number":  30,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Objeto math",
+        "topic":  "Objeto math",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-029-objeto-math",
+        "number":  29,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Destructuracion",
+        "topic":  "Destructuracion",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-019-destructuracion",
+        "number":  19,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Break \u0026 continue",
+        "topic":  "Break \u0026 continue",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-018-break-continue",
+        "number":  18,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Arrow Functions",
+        "topic":  "Arrow Functions",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-022-arrow-functions",
+        "number":  22,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Parametros REST \u0026 Operador Spread",
+        "topic":  "Parametros REST \u0026 Operador Spread",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-021-parametros-rest-operador-spread",
+        "number":  21,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Proxies",
+        "topic":  "Proxies",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-046-proxies",
+        "number":  46,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Variables",
+        "topic":  "Variables",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-034-variables",
+        "number":  34,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Templates HTML",
+        "topic":  "Templates HTML",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-056-templates-html",
+        "number":  56,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Web Apis",
+        "topic":  "Web Apis",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-047-web-apis",
+        "number":  47,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Expresiones Regulares",
+        "topic":  "Expresiones Regulares",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-032-expresiones-regulares",
+        "number":  32,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "alert, confirm y prompt",
+        "topic":  "alert, confirm y prompt",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-031-alert-confirm-y-prompt",
+        "number":  31,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Artimetica",
+        "topic":  "Artimetica",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-034-artimetica",
+        "number":  34,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Funciones Anónimas Autoejecutables",
+        "topic":  "Funciones Anónimas Autoejecutables",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-033-funciones-an-nimas-autoejecutables",
+        "number":  33,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Cadenas de texto",
+        "topic":  "Cadenas de texto",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-006-cadenas-de-texto",
+        "number":  6,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Constantes",
+        "topic":  "Constantes",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-005-constantes",
+        "number":  5,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Numeros",
+        "topic":  "Numeros",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-008-numeros",
+        "number":  8,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Template Strings",
+        "topic":  "Template Strings",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-007-template-strings",
+        "number":  7,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "AprendeJavascript.",
+        "topic":  "AprendeJavascript.",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-002-aprendejavascript",
+        "number":  2,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Introducción",
+        "topic":  "Introducción",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-001-introducci-n",
+        "number":  1,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Variables",
+        "topic":  "Variables",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-004-variables",
+        "number":  4,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Características y Gramática",
+        "topic":  "Características y Gramática",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-003-caracter-sticas-y-gram-tica",
+        "number":  3,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Tipos de operadores",
+        "topic":  "Tipos de operadores",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-014-tipos-de-operadores",
+        "number":  14,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Objetos",
+        "topic":  "Objetos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-013-objetos",
+        "number":  13,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Ciclos",
+        "topic":  "Ciclos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-016-ciclos",
+        "number":  16,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Condicionales",
+        "topic":  "Condicionales",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-015-condicionales",
+        "number":  15,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Indefinido",
+        "topic":  "Indefinido",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-010-indefinido",
+        "number":  10,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Booleans",
+        "topic":  "Booleans",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-009-booleans",
+        "number":  9,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Arreglos",
+        "topic":  "Arreglos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-012-arreglos",
+        "number":  12,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Funciones",
+        "topic":  "Funciones",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-011-funciones",
+        "number":  11,
+        "block":  "Fundamentos"
+    },
+    {
+        "title":  "Manejo de errores",
+        "topic":  "Manejo de errores",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-017-manejo-de-errores",
+        "number":  17,
+        "block":  "Manejo de errores"
+    },
+    {
+        "title":  "Módulos import  export",
+        "topic":  "Módulos import  export",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-034-m-dulos-import-export",
+        "number":  34,
+        "block":  "Modulos"
+    },
+    {
+        "title":  "Clases y Herencia",
+        "topic":  "Clases y Herencia",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-025-clases-y-herencia",
+        "number":  25,
+        "block":  "POO"
+    },
+    {
+        "title":  "Herencia Prrototipica",
+        "topic":  "Herencia Prrototipica",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-024-herencia-prrototipica",
+        "number":  24,
+        "block":  "POO"
+    },
+    {
+        "title":  "Prototipos",
+        "topic":  "Prototipos",
+        "courseName":  "JavaScript",
+        "courseId":  "javascript",
+        "classId":  "js-023-prototipos",
+        "number":  23,
+        "block":  "POO"
+    }
+]

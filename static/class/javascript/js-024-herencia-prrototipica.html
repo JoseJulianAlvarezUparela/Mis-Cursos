@@ -1,0 +1,122 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>24. Herencia Prrototipica</title>
+    <link rel="stylesheet" href="../../../assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">MD</div>
+          <div>
+            <h1>Mi Diario Tecnico</h1>
+            <p>Biblioteca viva de aprendizaje, codigo y conceptos.</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<nav class="topnav" aria-label="Navegacion principal">
+  <div class="topnav__links">
+    <a class="navbtn" href="../../index.html">Inicio</a>\n<a class="navbtn is-active" href="../../courses.html">Cursos</a>\n<a class="navbtn" href="../../topics.html">Temas</a>\n<a class="navbtn" href="../../search.html">Buscar</a>
+  </div>
+</nav>
+      </header>
+
+      <main class="view">
+        <section class="class">
+          <div class="class__header">
+            <div>
+              <p class="eyebrow">JavaScript · Clase 24</p>
+              <h2>Herencia Prrototipica</h2>
+              <p>Herencia Prrototipica</p>
+            </div>
+            <div class="class__nav">
+              <a class="navbtn" href="../../course/javascript.html">Volver al curso</a>
+            </div>
+          </div>
+
+          <div class="class__grid">
+            <section class="panel">
+              <h3>Conceptos principales</h3>
+              <ul>
+                <li>Concepto principal del tema</li>\n<li>Uso basico en JavaScript</li>\n<li>Ejemplos practicos</li>
+              </ul>
+            </section>
+            <section class="panel">
+              <h3>Codigo realizado</h3>
+              <pre><code>function Animal(nombre, sonido) {   
+    this.nombre = nombre;
+    this.sonido = sonido;
+}
+
+Animal.prototype.saludar = function() {
+    console.log(`Hola, me llamo ${this.nombre}`);
+};
+
+Animal.prototype.sonar = function() {
+    console.log(`Mira mi sonido ${this.sonido}`);
+};
+
+function Perro(nombre, sonido, raza) {
+    this.super = Animal;
+    this.super(nombre, sonido);
+    this.raza = raza;
+}
+
+Perro.prototype = new Animal();
+Perro.prototype.constructor = Perro;
+
+Perro.prototype.ladrar = function() {
+    console.log(&quot;Guau guau&quot;);
+}
+
+Perro.prototype.ladrar = function() {
+    console.log(&quot;Guau guau&quot;);
+}
+
+
+
+const Snnopy = new Perro(&quot;Snopy&quot;, &quot;Woof&quot;, &quot;Pastor AlemÃ¡n&quot;),
+Garfield = new Animal(&quot;Garfield&quot;, &quot;Meow&quot;);
+
+console.log(Snnopy);
+console.log(Garfield);
+
+console.log(&quot;------------------&quot;)
+
+Snnopy.sonar();
+Garfield.sonar();
+
+Snnopy.saludar();
+Garfield.saludar();
+
+</code></pre>
+            </section>
+          </div>
+
+          <section class="panel">
+            <h3>Codigo comentado</h3>
+            <div class="notes">
+              <div><strong>Flujo principal</strong><p>Resumen del flujo del codigo y sus pasos esenciales.</p></div>\n<div><strong>Detalle clave</strong><p>Enfasis en la parte mas importante del tema.</p></div>
+            </div>
+          </section>
+
+          <section class="panel panel--accent">
+            <h3>Idea principal</h3>
+            <p>Concepto principal del tema</p>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Diario tecnico personal. Crecimiento continuo, estructura permanente.</span>
+      </footer>
+    </div>
+    <script src="../../../assets/static.js"></script>
+  </body>
+</html>
+
